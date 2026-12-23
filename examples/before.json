@@ -1,0 +1,4 @@
+{"tools":[
+  {"name":"search","inputSchema":{"type":"object","properties":{"q":{"type":"string"},"limit":{"type":"integer","default":10}},"required":["q"]}},
+  {"name":"list_tags","inputSchema":{"type":"object"}}
+]}
